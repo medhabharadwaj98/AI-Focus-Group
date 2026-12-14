@@ -1,6 +1,6 @@
 # Can an AI focus group predict how Spotify users react to a price hike? 🎧
 
-**[▶ Open the interactive demo](https://medhabharadwaj98.github.io/spotify-ai-focus-group/)**
+**[▶ Open the interactive demo](https://medhabharadwaj98.github.io/AI-Focus-Group/)**
 
 We built an "AI copy" of the Spotify Reddit community. We made 28 AI personas from posts written *before* two US price
 hikes, showed them Spotify's announcement, and compared their reactions with what real users said afterwards.
