@@ -1,0 +1,17 @@
+# Raw Reddit data and large intermediate files are not committed
+*.jsonl
+spotify_*_corpus.csv
+spotify_persona_core*.csv
+spotify_ground_truth_core*.csv
+persona_sample_segmented*.csv
+real_rows.csv
+real_labels.csv
+handcheck_100.csv
+index/
+drafts/
+briefs/
+out/
+holdout_2026/
+__pycache__/
+.DS_Store
+.env
